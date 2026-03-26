@@ -7,7 +7,7 @@ A lightweight network scanning toolkit that performs a **ping sweep** across a r
 ## How It Works
 
 1. The script detects the IP address of the device running it
-2. It extracts the subnet prefix (e.g. `192.168.2` from `192.168.2.103`)
+2. It extracts the subnet prefix (e.g. `192.168.0` from `192.168.0.103`)
 3. It pings every IP in the range `.100` to `.130` on that subnet
 4. Active IPs are reported along with their hostname, MAC address, and manufacturer (depending on the script used)
 
